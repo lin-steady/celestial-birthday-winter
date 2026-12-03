@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080914"><meta name="description" content="穿越七幕星海，赴一场只为你点亮的生日星旅。"><title>Celestial Birthday · 生日星旅</title><link rel="icon" href="./media/star.svg">  <script type="module" crossorigin src="./assets/index-Dk67Ne-v.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/opening-particles-C0kVGrtw.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-VMP0ZLtt.css">
+</head>
+<body><div id="app" data-chapter="0" data-cover="true">
+<div id="stage" aria-label="互动星空"><div class="deep-space"></div><canvas id="space" aria-hidden="true"></canvas><div class="shade"></div></div>
+<header class="mast"><div class="brand"><span class="brandmark" data-icon="brand"></span><span>Celestial <i>Atlas</i></span></div><div class="tools">
+<button id="music" class="tool music" title="背景音乐" aria-label="开启背景音乐" aria-pressed="false"><span data-icon="sound"></span><span id="music-label">音乐关</span></button>
+<button id="full" class="tool round" title="全屏观看" aria-label="全屏观看" data-icon="full"></button>
+<button id="settings" class="tool round" title="播放设置" aria-label="播放设置" aria-haspopup="dialog" data-icon="settings"></button></div></header>
+<main class="stage-ui">
+<section class="intro" aria-label="当前章节"><div class="chapter-kicker"><span class="kicker-line"></span><span id="chapter-no">CHAPTER 01</span><span class="kicker-dot">/</span><span id="chapter-en">STELLAR OVERTURE</span></div>
+<h1 id="title"><span>Celestial</span><em>Birthday</em></h1>
+<div class="dedication"><span data-icon="spark"></span><span class="dedication-line"></span></div>
+<p id="verse">穿过星海，抵达有你的这一天。</p><p id="personal"></p>
+<div class="actions"><button class="primary" id="primary"><span data-icon="play"></span><span id="primary-label">开启星旅</span></button><span class="listen" id="hint"><span data-icon="headphones"></span><span>建议佩戴耳机</span></span><button id="replay-opening" class="tool round" aria-label="重看星树序幕" title="重看星树序幕" data-icon="replay"></button></div>
+<div id="shapes" hidden aria-label="粒子形态"></div></section>
+<div class="atlas-note" aria-hidden="true"><span class="locator"></span><div><b id="figure">FIG. 01</b><span id="figure-name">THE RINGED PLANET</span></div></div>
+<figure id="photo" hidden><img alt="送给寿星的专属照片"></figure></main>
+<footer class="atlas"><div class="atlas-head"><div class="atlas-title"><span data-icon="route"></span><strong>星旅航线</strong><small>JOURNEY MAP</small></div><span class="count"><b id="current">01</b><i>/</i>07</span></div><nav aria-label="星旅章节" id="chapters"></nav></footer>
+<dialog id="options"><div class="modal-head"><h2>播放设置</h2><button id="close" aria-label="关闭设置" class="tool round" data-icon="close"></button></div><fieldset><legend>画面性能</legend><label><input type="radio" name="quality" value="auto" checked>自动适配</label><label><input type="radio" name="quality" value="low">低性能模式</label></fieldset><p id="quality-note"></p><button id="replay" class="secondary"><span data-icon="replay"></span>从头播放</button></dialog>
+<div role="status" id="notice" aria-live="polite"></div>
+</div></body></html>
